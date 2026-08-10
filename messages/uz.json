@@ -1,0 +1,57 @@
+{
+  "header": {
+    "deliveryTo": "Yetkazib berish:",
+    "selectCity": "Shaharni tanlang",
+    "sellerCabinet": "Sotuvchi kabineti",
+    "becomeSeller": "Sotuvchi bo'lish",
+    "helpCenter": "Yordam",
+    "trackOrder": "Buyurtmani kuzatish",
+    "catalog": "Katalog",
+    "searchPlaceholder": "Mahsulot, brend yoki kategoriya qidirish",
+    "search": "Qidirish",
+    "favorites": "Sevimlilar",
+    "cart": "Savat",
+    "profile": "Profil",
+    "login": "Kirish",
+    "allCategories": "Barcha kategoriyalar"
+  },
+  "footer": {
+    "customers": "Xaridorlarga",
+    "howToOrder": "Buyurtma qanday beriladi",
+    "paymentMethods": "To'lov usullari",
+    "deliveryInfo": "Yetkazib berish va to'lov",
+    "returns": "Mahsulotni qaytarish",
+    "faq": "Savol-javoblar",
+    "sellers": "Sotuvchilarga",
+    "becomeSeller": "Sotuvchi bo'lish",
+    "sellerTerms": "Hamkorlik shartlari",
+    "sellerSupport": "Sotuvchilar uchun qo'llab-quvvatlash",
+    "company": "Kompaniya",
+    "about": "Kompaniya haqida",
+    "contacts": "Kontaktlar",
+    "vacancies": "Bo'sh ish o'rinlari",
+    "privacyPolicy": "Maxfiylik siyosati",
+    "termsOfUse": "Foydalanuvchi shartnomasi",
+    "app": "Ilova",
+    "downloadApp": "Ilovani yuklab oling",
+    "copyright": "Barcha huquqlar himoyalangan",
+    "paymentSystems": "To'lov tizimlari"
+  },
+  "mobileNav": {
+    "home": "Bosh sahifa",
+    "catalog": "Katalog",
+    "cart": "Savat",
+    "favorites": "Sevimlilar",
+    "profile": "Profil"
+  },
+  "common": {
+    "currency": "so'm",
+    "loading": "Yuklanmoqda...",
+    "error": "Nimadir xato ketdi",
+    "retry": "Qayta urinish",
+    "close": "Yopish",
+    "cancel": "Bekor qilish",
+    "confirm": "Tasdiqlash",
+    "save": "Saqlash"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "header": {
+    "deliveryTo": "Доставка:",
+    "selectCity": "Выбрать город",
+    "sellerCabinet": "Кабинет продавца",
+    "becomeSeller": "Стать продавцом",
+    "helpCenter": "Помощь",
+    "trackOrder": "Отследить заказ",
+    "catalog": "Каталог",
+    "searchPlaceholder": "Найти товар, бренд или категорию",
+    "search": "Найти",
+    "favorites": "Избранное",
+    "cart": "Корзина",
+    "profile": "Профиль",
+    "login": "Войти",
+    "allCategories": "Все категории"
+  },
+  "footer": {
+    "customers": "Покупателям",
+    "howToOrder": "Как сделать заказ",
+    "paymentMethods": "Способы оплаты",
+    "deliveryInfo": "Доставка и оплата",
+    "returns": "Возврат товара",
+    "faq": "Вопросы и ответы",
+    "sellers": "Продавцам",
+    "becomeSeller": "Стать продавцом",
+    "sellerTerms": "Условия сотрудничества",
+    "sellerSupport": "Поддержка продавцов",
+    "company": "Компания",
+    "about": "О компании",
+    "contacts": "Контакты",
+    "vacancies": "Вакансии",
+    "privacyPolicy": "Политика конфиденциальности",
+    "termsOfUse": "Пользовательское соглашение",
+    "app": "Приложение",
+    "downloadApp": "Скачайте приложение",
+    "copyright": "Все права защищены",
+    "paymentSystems": "Способы оплаты"
+  },
+  "mobileNav": {
+    "home": "Главная",
+    "catalog": "Каталог",
+    "cart": "Корзина",
+    "favorites": "Избранное",
+    "profile": "Профиль"
+  },
+  "common": {
+    "currency": "сўм",
+    "loading": "Загрузка...",
+    "error": "Что-то пошло не так",
+    "retry": "Повторить",
+    "close": "Закрыть",
+    "cancel": "Отмена",
+    "confirm": "Подтвердить",
+    "save": "Сохранить"
+  }
+}

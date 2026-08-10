@@ -1,0 +1,57 @@
+{
+  "header": {
+    "deliveryTo": "Delivery to:",
+    "selectCity": "Select city",
+    "sellerCabinet": "Seller dashboard",
+    "becomeSeller": "Become a seller",
+    "helpCenter": "Help center",
+    "trackOrder": "Track order",
+    "catalog": "Catalog",
+    "searchPlaceholder": "Search products, brands or categories",
+    "search": "Search",
+    "favorites": "Favorites",
+    "cart": "Cart",
+    "profile": "Profile",
+    "login": "Sign in",
+    "allCategories": "All categories"
+  },
+  "footer": {
+    "customers": "Customers",
+    "howToOrder": "How to order",
+    "paymentMethods": "Payment methods",
+    "deliveryInfo": "Delivery & payment",
+    "returns": "Returns",
+    "faq": "FAQ",
+    "sellers": "Sellers",
+    "becomeSeller": "Become a seller",
+    "sellerTerms": "Terms of cooperation",
+    "sellerSupport": "Seller support",
+    "company": "Company",
+    "about": "About us",
+    "contacts": "Contacts",
+    "vacancies": "Careers",
+    "privacyPolicy": "Privacy policy",
+    "termsOfUse": "Terms of use",
+    "app": "App",
+    "downloadApp": "Download the app",
+    "copyright": "All rights reserved",
+    "paymentSystems": "Payment systems"
+  },
+  "mobileNav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "cart": "Cart",
+    "favorites": "Favorites",
+    "profile": "Profile"
+  },
+  "common": {
+    "currency": "UZS",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "close": "Close",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save"
+  }
+}
